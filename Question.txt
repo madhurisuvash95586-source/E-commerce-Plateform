@@ -1,0 +1,7 @@
+1. E-Commerce Platform
+. Features:
+o User authentication (Sign up/Login)
+o Product catalog with search and filter options
+o Shopping cart and payment gateway integration (e.g., Stripe, Razorpay)
+o Admin dashboard for inventory management
+. Tech Stack: MERN (MongoDB, Express.js, React, Node.js), Stripe API
